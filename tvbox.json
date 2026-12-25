@@ -104,7 +104,7 @@
     },
     {
       "key": "src12",
-      "name": "jyzyapi.com",
+      "name": "金鹰资源",
       "type": 1,
       "api": "https://jyzyapi.com/provide/vod/from/jinyingm3u8/at/json",
       "searchable": 1,
@@ -194,7 +194,7 @@
     },
     {
       "key": "src22",
-      "name": "www.iqiyizyapi.com",
+      "name": "爱奇艺资源",
       "type": 1,
       "api": "https://www.iqiyizyapi.com/api.php/provide/vod",
       "searchable": 1,
@@ -221,15 +221,6 @@
     },
     {
       "key": "src25",
-      "name": "爱奇艺资源",
-      "type": 0,
-      "api": "https://iqiyizyapi.com/api.php/provide/vod/at/xml",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 1
-    },
-    {
-      "key": "src26",
       "name": "新浪资源",
       "type": 1,
       "api": "https://api.xinlangapi.me/xinlangapi.php/provide/vod",
@@ -238,16 +229,7 @@
       "filterable": 1
     },
     {
-      "key": "src27",
-      "name": "金鹰资源",
-      "type": 1,
-      "api": "https://jyzyapi.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 1
-    },
-    {
-      "key": "src28",
+      "key": "src26",
       "name": "如意资源",
       "type": 1,
       "api": "https://cj.rytvapi.com/api.php/provide/vod",
@@ -256,7 +238,7 @@
       "filterable": 1
     },
     {
-      "key": "src29",
+      "key": "src27",
       "name": "电影天堂",
       "type": 1,
       "api": "https://api.dyttcj.com/api.php/provide/vod/at/json",
@@ -265,7 +247,7 @@
       "filterable": 1
     },
     {
-      "key": "src30",
+      "key": "src28",
       "name": "巨量资源",
       "type": 0,
       "api": "https://api.juliang.live/api/provide/vod/at/xml",
