@@ -176,7 +176,7 @@
     },
     {
       "key": "src20",
-      "name": "api.yyzy-tv.vip",
+      "name": "影音资源",
       "type": 1,
       "api": "https://api.yyzy-tv.vip/inc/apijson.php",
       "searchable": 1,
